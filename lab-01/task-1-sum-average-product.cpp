@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c, d, sum, average, product;
+    cout << "Enter 4 numbers: ";
+    cin >> a >> b >> c >> d;
+    sum = a + b + c + d;
+    average = sum / 4;
+    product = a * b * c * d;
+    cout << "Sum: " << sum << endl;
+    cout << "Average: " << average << endl;
+    cout << "Product: " << product << endl;
+    return 0;
+}
